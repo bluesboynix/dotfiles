@@ -25,19 +25,19 @@ multiplier = 3
 size = 12.0
 
 [font.normal]
-family = "Hack Nerd Font"
+family = "FiraCode Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "Hack Nerd Font"
+family = "FiraCode Nerd Font"
 style = "Bold"
 
 [font.italic]
-family = "Hack Nerd Font"
+family = " FiraCode Nerd Font"
 style = "Italic"
 
 [font.bold_italic]
-family = "Hack Nerd Font"
+family = "FiraCode Nerd Font"
 style = "Bold Italic"
 
 [font.offset]

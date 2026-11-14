@@ -1,0 +1,114 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 35,
+    "spacing": 6,
+
+    "modules-right": [
+        "network",
+        "pulseaudio",
+        "bluetooth",
+        "idle_inhibitor",
+        "clock",
+        "custom/power"
+
+    ],
+
+    "modules-center": [
+        "wlr/taskbar"
+    ],
+
+    "modules-left": [
+        "custom/notification",
+        "custom/launcher",
+        "custom/workspaces"
+    ],
+
+
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "  {ifname}",
+        "format-disconnected": "  Off",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "on-click": "foot -e nmtui"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "  Muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol",
+        "on-scroll-up": "pamixer -i 5",
+        "on-scroll-down": "pamixer -d 5"
+    },
+
+    "bluetooth": {
+        "format": "  {status}",
+        "format-disabled": "  Off",
+        "format-off": "  Off",
+        "format-on": "  On",
+        "format-connected": "  {device_alias}",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "on-click": "blueman-manager"
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        }
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "{:%Y-%m-%d %A}",
+        "on-click": "foot -e calcurse"
+    },
+
+    "custom/power": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "wlogout"
+    },
+
+    "wlr/taskbar": {
+        "format": "{icon}  {name}",
+        "icon-size": 18,
+        "tooltip-format": "{name}",
+        "on-click": "minimize-raise",
+        "on-click-middle": "close"
+    },
+
+    "custom/notification": {
+        "tooltip": false,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "",
+            "none": "",
+            "dnd-notification": "",
+            "dnd-none": ""
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "escape": true
+    },
+
+    "custom/launcher": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "pkill fuzzel || fuzzel"
+    },
+
+    "custom/workspaces": {
+        "format": "{}",
+        "exec": "echo '1 2 3 4'",
+        "tooltip": false,
+        "on-click": "true"
+    }
+}

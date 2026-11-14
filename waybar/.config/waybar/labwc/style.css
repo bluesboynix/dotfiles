@@ -1,0 +1,47 @@
+* {
+    font-family: "Fira Code Font", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: rgba(10,10,10,0.95);
+    color: #cdd6f4;
+}
+
+#network, #pulseaudio, #bluetooth, #idle_inhibitor, #clock, #custom-power,
+#custom-launcher, #custom-workspaces, #taskbar {
+    padding: 0 10px;
+    margin: 4px 2px;
+    border-radius: 6px;
+}
+
+#custom-power {
+    color: #f38ba8;
+}
+
+#custom-launcher {
+    color: #89b4fa;
+}
+
+#custom-workspaces {
+    color: #a6e3a1;
+}
+
+#idle_inhibitor.activated {
+    color: #a6e3a1;
+}
+
+#idle_inhibitor.deactivated {
+    color: #6c7086;
+}
+
+#taskbar button {
+    padding: 0 8px;
+    border-radius: 4px;
+}
+
+#taskbar button.active {
+    color: #ffffff;
+    background-color: rgba(10,10,10,0.5);
+}

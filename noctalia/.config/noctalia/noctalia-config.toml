@@ -57,16 +57,16 @@ order = [ "default" ]
     hover_highlight = true
     layer = "top"
     margin_edge = 5
-    margin_ends = 100
+    margin_ends = 0
     margin_opposite_edge = 0
     padding = 16
     panel_overlap = 1
     position = "bottom"
-    radius = 12
-    radius_bottom_left = 12
-    radius_bottom_right = 12
-    radius_top_left = 12
-    radius_top_right = 12
+    radius = 10
+    radius_bottom_left = 0
+    radius_bottom_right = 0
+    radius_top_left = 0
+    radius_top_right = 0
     reserve_space = true
     scale = 1.0
     shadow = true
@@ -108,7 +108,6 @@ refresh_minutes = 15
     use_event_reminders = true
 
 [control_center]
-circular_avatar = true
 hidden_tabs = []
 show_avatar_border = true
 show_session_button = true
@@ -414,7 +413,8 @@ enabled = []
     name = "community"
 
 [shell]
-app_icon_colorize = false
+circular_avatar = true
+colorize_icons = false
 avatar_path = ""
 button_borders = true
 card_borders = true

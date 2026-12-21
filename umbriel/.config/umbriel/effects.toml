@@ -1,0 +1,16 @@
+[appearance.blur]
+radius = 3
+
+# Optional title bar with modifier-free dragging and floating frame resizing.
+# [appearance.title_bar]
+# mode = "on"
+# height = 28
+# font = "sans 10"
+# button_position = "right"
+# buttons = ["minimize", "maximize", "close"]
+# button_size = -1
+# button_gap = 8
+# button_padding = -1
+# button_corner_radius = -1
+# button_glyph = "hover"
+# button_background = true

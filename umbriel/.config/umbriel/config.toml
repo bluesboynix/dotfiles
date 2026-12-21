@@ -1,0 +1,19 @@
+# Umbriel configuration hub.
+# Section files are included in order; later values override earlier ones.
+
+[include]
+files = [
+  "general.toml",
+  "outputs.toml",
+  "appearance.toml",
+  "effects.toml",
+  "input.toml",
+  "keybinds.toml",
+  "layout.toml",
+  "window-rules.toml",
+  "layer-rules.toml",
+  "overview.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]

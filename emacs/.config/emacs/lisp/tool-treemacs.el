@@ -18,15 +18,22 @@
   (treemacs-show-hidden-files nil)
   (treemacs-project-follow-mode t)
   (treemacs-is-never-other-window nil)
+  (treemacs-width 30)
   :config
   (treemacs-filewatch-mode 1)
   (treemacs-follow-mode 1)
   (treemacs-git-mode 'simple))
 
+(use-package nerd-icons
+  :config
+  ;; Set the font family (adjust to the Nerd Font you have installed)
+  (setq nerd-icons-font-family "Symbols Nerd Font Mono"))
+
 (use-package treemacs-nerd-icons
   :after treemacs
   :config
-  (treemacs-load-theme "Nerd Icons"))
+  ;; IMPORTANT: The theme name is case-sensitive and must be lowercase.
+  (treemacs-load-theme "nerd-icons"))
 
 (use-package treemacs-icons-dired
   :after (treemacs dired)
